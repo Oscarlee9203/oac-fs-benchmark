@@ -12,13 +12,13 @@ authors:
     orcid: "https://orcid.org/0000-0001-5232-5374"
     affiliation: "Department of Biotechnology Medicine, MacKay Memorial Hospital, Taipei, Taiwan"
 license: MIT
-version: "1.1.0"
-date-released: "2026-10-07"
+version: "1.2.0"
+date-released: "2026-12-15"
 doi: 10.5281/zenodo.22188862
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23219920
-    description: "Version 1.1.0, the release used for the article"
+    description: "Version 1.1.0, the release used for the original submission"
 repository-code: "https://github.com/Oscarlee9203/oac-fs-benchmark"
 keywords: ["feature selection", "benchmarking", "transcriptomics", "disease-attributable variance", "cross-cohort generalization"]
 preferred-citation:

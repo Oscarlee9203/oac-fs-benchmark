@@ -49,7 +49,7 @@ def moderated_ttest(X, y):
     s2 = ((n1-1)*v1 + (n0-1)*v0) / df_res        # pooled residual variance
     s2 = np.clip(s2, 1e-12, None)
     # eBayes: estimate prior d0, s0^2 from distribution of s2 (Smyth 2004, method of moments)
-    z = np.log(s2)
+    z = np.log(np.maximum(s2, 1e-5*np.median(s2)))   # limma (fitFDist) floors very small variances when estimating the prior
     e = z - sp.digamma(df_res/2) + np.log(df_res/2)
     emean = e.mean()
     evar = e.var(ddof=1) - sp.polygamma(1, df_res/2)   # df_res scalar -> scalar
@@ -58,7 +58,7 @@ def moderated_ttest(X, y):
     else:
         from scipy.optimize import brentq
         try:
-            d0 = 2*brentq(lambda d: sp.polygamma(1, d/2) - evar, 1e-3, 1e6)
+            d0 = brentq(lambda d: sp.polygamma(1, d/2) - evar, 1e-3, 1e6)   # solves trigamma(d0/2) = evar for d0 (v1.1.0 doubled this value)
         except Exception:
             d0 = 1e6
         s0_2 = np.exp(emean + sp.digamma(d0/2) - np.log(d0/2))

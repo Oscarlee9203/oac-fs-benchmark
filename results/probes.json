@@ -1,0 +1,242 @@
+{
+ "OA_synovium_55235": {
+  "n_probes": 22283,
+  "n_unannotated": 1127,
+  "n_multi_gene": 1223,
+  "n_unique_genes_single": 12502,
+  "panels": {
+   "DE": {
+    "unique_gene_symbols": 75,
+    "unannotated": 0,
+    "multi_gene": 12
+   },
+   "HV": {
+    "unique_gene_symbols": 62,
+    "unannotated": 4,
+    "multi_gene": 23
+   },
+   "Random(seed 0)": {
+    "unique_gene_symbols": 92,
+    "unannotated": 7,
+    "multi_gene": 1
+   }
+  },
+  "probe_level": {
+   "DAV_DE": 0.8090631919428564,
+   "DAV_HV": 0.5524802073532273,
+   "DAV_random": 0.06585342267689194
+  },
+  "gene_level": {
+   "n_genes": 12502,
+   "DAV_DE": 0.786109218305946,
+   "DAV_HV": 0.4808332639189069,
+   "DAV_random": 0.07006176561701341,
+   "AUC_DE": 1.0,
+   "AUC_HV": 1.0,
+   "AUC_random": {
+    "mean": 0.9955,
+    "sd": 0.0201246117974981,
+    "p2_5": 0.95275,
+    "p97_5": 1.0,
+    "min": 0.91,
+    "max": 1.0,
+    "n": 20
+   }
+  }
+ },
+ "OA_synovium_55457": {
+  "n_probes": 22283,
+  "n_unannotated": 1127,
+  "n_multi_gene": 1223,
+  "n_unique_genes_single": 12502,
+  "panels": {
+   "DE": {
+    "unique_gene_symbols": 79,
+    "unannotated": 8,
+    "multi_gene": 7
+   },
+   "HV": {
+    "unique_gene_symbols": 69,
+    "unannotated": 9,
+    "multi_gene": 11
+   },
+   "Random(seed 0)": {
+    "unique_gene_symbols": 92,
+    "unannotated": 7,
+    "multi_gene": 1
+   }
+  },
+  "probe_level": {
+   "DAV_DE": 0.7012373565675292,
+   "DAV_HV": 0.22976964148601792,
+   "DAV_random": 0.07458484749508656
+  },
+  "gene_level": {
+   "n_genes": 12502,
+   "DAV_DE": 0.6202546178082367,
+   "DAV_HV": 0.12213222608710057,
+   "DAV_random": 0.06895105007780054,
+   "AUC_DE": 0.95,
+   "AUC_HV": 0.96,
+   "AUC_random": {
+    "mean": 0.9579999999999999,
+    "sd": 0.031220775808830602,
+    "p2_5": 0.8885000000000001,
+    "p97_5": 0.99525,
+    "min": 0.86,
+    "max": 1.0,
+    "n": 20
+   }
+  }
+ },
+ "RA_synovium_55235": {
+  "n_probes": 22283,
+  "n_unannotated": 1127,
+  "n_multi_gene": 1223,
+  "n_unique_genes_single": 12502,
+  "panels": {
+   "DE": {
+    "unique_gene_symbols": 57,
+    "unannotated": 2,
+    "multi_gene": 25
+   },
+   "HV": {
+    "unique_gene_symbols": 44,
+    "unannotated": 4,
+    "multi_gene": 34
+   },
+   "Random(seed 0)": {
+    "unique_gene_symbols": 92,
+    "unannotated": 7,
+    "multi_gene": 1
+   }
+  },
+  "probe_level": {
+   "DAV_DE": 0.9054141094298627,
+   "DAV_HV": 0.8824809178720642,
+   "DAV_random": 0.07171776807297865
+  },
+  "gene_level": {
+   "n_genes": 12502,
+   "DAV_DE": 0.8598202378872217,
+   "DAV_HV": 0.6802765832427363,
+   "DAV_random": 0.07939906888879009,
+   "AUC_DE": 1.0,
+   "AUC_HV": 1.0,
+   "AUC_random": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "p2_5": 1.0,
+    "p97_5": 1.0,
+    "min": 1.0,
+    "max": 1.0,
+    "n": 20
+   }
+  }
+ },
+ "RA_synovium_55457": {
+  "n_probes": 22283,
+  "n_unannotated": 1127,
+  "n_multi_gene": 1223,
+  "n_unique_genes_single": 12502,
+  "panels": {
+   "DE": {
+    "unique_gene_symbols": 71,
+    "unannotated": 6,
+    "multi_gene": 16
+   },
+   "HV": {
+    "unique_gene_symbols": 56,
+    "unannotated": 2,
+    "multi_gene": 24
+   },
+   "Random(seed 0)": {
+    "unique_gene_symbols": 92,
+    "unannotated": 7,
+    "multi_gene": 1
+   }
+  },
+  "probe_level": {
+   "DAV_DE": 0.6672290005135646,
+   "DAV_HV": 0.4054419847681524,
+   "DAV_random": 0.06385412722682762
+  },
+  "gene_level": {
+   "n_genes": 12502,
+   "DAV_DE": 0.6012967605258817,
+   "DAV_HV": 0.2319793548270696,
+   "DAV_random": 0.0614120824399072,
+   "AUC_DE": 0.9933333333333333,
+   "AUC_HV": 0.9366666666666665,
+   "AUC_random": {
+    "mean": 0.97,
+    "sd": 0.029319773580418717,
+    "p2_5": 0.9140833333333332,
+    "p97_5": 1.0,
+    "min": 0.8966666666666666,
+    "max": 1.0,
+    "n": 20
+   }
+  }
+ },
+ "AD_brain_5281": {
+  "n_probes": 54675,
+  "n_unannotated": 9557,
+  "n_multi_gene": 2214,
+  "n_unique_genes_single": 20848,
+  "panels": {
+   "DE": {
+    "unique_gene_symbols": 72,
+    "unannotated": 17,
+    "multi_gene": 5
+   },
+   "HV": {
+    "unique_gene_symbols": 55,
+    "unannotated": 32,
+    "multi_gene": 6
+   },
+   "Random(seed 0)": {
+    "unique_gene_symbols": 84,
+    "unannotated": 10,
+    "multi_gene": 5
+   }
+  },
+  "probe_level": {
+   "DAV_DE": 0.3777976326255643,
+   "DAV_HV": 0.10846942618396113,
+   "DAV_random": 0.014080178833216777
+  },
+  "gene_level": {
+   "n_genes": 20848,
+   "DAV_DE": 0.35693282293404205,
+   "DAV_HV": 0.03141354254010861,
+   "DAV_random": 0.0187496941223675,
+   "AUC_DE": 0.9710207612456747,
+   "AUC_HV": 0.9552749682074942,
+   "AUC_random": {
+    "mean": 0.9409492773982393,
+    "sd": 0.02084346665435147,
+    "p2_5": 0.9019507216159465,
+    "p97_5": 0.9729412713551987,
+    "min": 0.9006165035144273,
+    "max": 0.9805275091434261,
+    "n": 20
+   }
+  }
+ },
+ "synovium_transfer_gene_level": {
+  "n_genes": 12502,
+  "DE_in": 0.7031819180570913,
+  "DE_cross": 0.1753437879831919,
+  "random": {
+   "mean": 0.06928831659708168,
+   "sd": 0.011536784689712276,
+   "p2_5": 0.04909279986795417,
+   "p97_5": 0.09382969202489663,
+   "min": 0.034613804443024816,
+   "max": 0.13018604607859488,
+   "n": 10000
+  },
+  "pct_random_below": 100.0
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "OA_cartilage_114007": {
+  "lr": {
+   "DE": 1.0,
+   "Random_mean": 0.9949999999999999,
+   "Random_min": 0.9833333333333334,
+   "Random_max": 1.0
+  },
+  "svm": {
+   "DE": 1.0,
+   "Random_mean": 0.9949999999999999,
+   "Random_min": 0.9833333333333334,
+   "Random_max": 1.0
+  },
+  "rf": {
+   "DE": 1.0,
+   "Random_mean": 0.9933333333333334,
+   "Random_min": 0.975,
+   "Random_max": 1.0
+  }
+ },
+ "OA_cartilage_117999": {
+  "lr": {
+   "DE": 1.0,
+   "Random_mean": 0.9899999999999999,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  },
+  "svm": {
+   "DE": 1.0,
+   "Random_mean": 0.9899999999999999,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  },
+  "rf": {
+   "DE": 1.0,
+   "Random_mean": 0.9650000000000001,
+   "Random_min": 0.85,
+   "Random_max": 1.0
+  }
+ },
+ "OA_cartilage_57218": {
+  "lr": {
+   "DE": 0.9125,
+   "Random_mean": 0.7570833333333333,
+   "Random_min": 0.5422619047619047,
+   "Random_max": 0.8767857142857143
+  },
+  "svm": {
+   "DE": 0.9,
+   "Random_mean": 0.7324999999999999,
+   "Random_min": 0.4928571428571429,
+   "Random_max": 0.8702380952380953
+  },
+  "rf": {
+   "DE": 0.9110119047619047,
+   "Random_mean": 0.7411904761904762,
+   "Random_min": 0.6392857142857142,
+   "Random_max": 0.8339285714285716
+  }
+ },
+ "OA_synovium_55235": {
+  "lr": {
+   "DE": 1.0,
+   "Random_mean": 0.99,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  },
+  "svm": {
+   "DE": 1.0,
+   "Random_mean": 0.99,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  },
+  "rf": {
+   "DE": 1.0,
+   "Random_mean": 0.9949999999999999,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  }
+ },
+ "OA_synovium_55457": {
+  "lr": {
+   "DE": 0.95,
+   "Random_mean": 0.9400000000000001,
+   "Random_min": 0.8,
+   "Random_max": 1.0
+  },
+  "svm": {
+   "DE": 0.95,
+   "Random_mean": 0.95,
+   "Random_min": 0.85,
+   "Random_max": 1.0
+  },
+  "rf": {
+   "DE": 0.925,
+   "Random_mean": 0.9349999999999999,
+   "Random_min": 0.85,
+   "Random_max": 1.0
+  }
+ },
+ "RA_synovium_55235": {
+  "lr": {
+   "DE": 1.0,
+   "Random_mean": 1.0,
+   "Random_min": 1.0,
+   "Random_max": 1.0
+  },
+  "svm": {
+   "DE": 1.0,
+   "Random_mean": 1.0,
+   "Random_min": 1.0,
+   "Random_max": 1.0
+  },
+  "rf": {
+   "DE": 1.0,
+   "Random_mean": 1.0,
+   "Random_min": 1.0,
+   "Random_max": 1.0
+  }
+ },
+ "RA_synovium_55457": {
+  "lr": {
+   "DE": 0.9666666666666666,
+   "Random_mean": 0.9799999999999999,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  },
+  "svm": {
+   "DE": 0.9666666666666666,
+   "Random_mean": 0.9833333333333332,
+   "Random_min": 0.95,
+   "Random_max": 1.0
+  },
+  "rf": {
+   "DE": 0.9666666666666666,
+   "Random_mean": 0.9641666666666666,
+   "Random_min": 0.9083333333333332,
+   "Random_max": 1.0
+  }
+ },
+ "AD_brain_5281": {
+  "lr": {
+   "DE": 0.9622597078046905,
+   "Random_mean": 0.9220309619574325,
+   "Random_min": 0.8669109021185145,
+   "Random_max": 0.9515234525182621
+  },
+  "svm": {
+   "DE": 0.9516226500655567,
+   "Random_mean": 0.9047090369581721,
+   "Random_min": 0.8712648734707559,
+   "Random_max": 0.9448400023659538
+  },
+  "rf": {
+   "DE": 0.943993496091247,
+   "Random_mean": 0.9331912343871686,
+   "Random_min": 0.9189862873253876,
+   "Random_max": 0.9564814814814815
+  }
+ }
+}

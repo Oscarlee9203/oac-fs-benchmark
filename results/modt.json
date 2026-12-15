@@ -1,0 +1,20 @@
+{
+ "OA_cartilage_114007": {
+  "pctDE_released": 16.0,
+  "pctDE_corrected": 15.9,
+  "d0_corrected": 0.8843460057831484,
+  "d0_released": 1.7686920115662967
+ },
+ "OA_cartilage_117999": {
+  "pctDE_released": 6.3,
+  "pctDE_corrected": 7.2,
+  "d0_corrected": 3.6476911048918685,
+  "d0_released": 7.295382209783737
+ },
+ "OA_cartilage_57218": {
+  "pctDE_released": 1.9,
+  "pctDE_corrected": 1.7,
+  "d0_corrected": 1.7435875025979162,
+  "d0_released": 3.4871750051958323
+ }
+}
