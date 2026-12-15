@@ -1,0 +1,76 @@
+{
+ "OA_cartilage_114007": {
+  "class_stratified": {
+   "dav": [
+    0.5810377900030941,
+    0.567984245418788,
+    0.5940913345874002
+   ],
+   "random": [
+    0.06606971613628003,
+    0.06128892715063643,
+    0.07085050512192363
+   ],
+   "jaccard_mean": 0.2947612975612419,
+   "mean_shared_genes": 45.238461538461536,
+   "n_genes_in_half_or_more_splits": 61,
+   "n_genes_ever_selected": 669,
+   "full_cohort_panel_recovered": 59.675
+  }
+ },
+ "OA_cartilage_117999": {
+  "class_stratified": {
+   "dav": [
+    0.36259578228773676,
+    0.3352879437034597,
+    0.3899036208720138
+   ],
+   "random": [
+    0.11021317804811248,
+    0.09896895247832056,
+    0.1214574036179044
+   ],
+   "jaccard_mean": 0.11303054548138788,
+   "mean_shared_genes": 19.883333333333333,
+   "n_genes_in_half_or_more_splits": 20,
+   "n_genes_ever_selected": 1374,
+   "full_cohort_panel_recovered": 33.825
+  }
+ },
+ "OA_cartilage_57218": {
+  "class_stratified": {
+   "dav": [
+    0.1582827579416831,
+    0.1481385694117126,
+    0.16842694647165357
+   ],
+   "random": [
+    0.02006271128017109,
+    0.017527838735681724,
+    0.02259758382466046
+   ],
+   "jaccard_mean": 0.2546126956403658,
+   "mean_shared_genes": 40.274358974358975,
+   "n_genes_in_half_or_more_splits": 52,
+   "n_genes_ever_selected": 900,
+   "full_cohort_panel_recovered": 54.875
+  },
+  "participant_level": {
+   "dav": [
+    0.20815543955736554,
+    0.1997314628825964,
+    0.21657941623213467
+   ],
+   "random": [
+    0.016281189291029296,
+    0.014900679278644,
+    0.01766169930341459
+   ],
+   "jaccard_mean": 0.3139738331492145,
+   "mean_shared_genes": 47.53589743589744,
+   "n_genes_in_half_or_more_splits": 60,
+   "n_genes_ever_selected": 703,
+   "full_cohort_panel_recovered": 60.4
+  }
+ }
+}

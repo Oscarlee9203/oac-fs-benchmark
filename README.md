@@ -96,3 +96,14 @@ which always resolves to the latest version, is
 
 Parts of the code were written with an AI assistant (Anthropic Claude) under author supervision;
 the authors reviewed the code and verified the results.
+
+## Release v1.2.0 (revision)
+
+Analyses added in revision are in separate modules that use the loaders and selectors of the pipeline unchanged.
+
+- `rev_data.py`, `rev_analyses.py`: analyses that do not involve a neural network (results in `results/`).
+- `rev_deep.py`: re-run of the deep selectors with several seeds, gate-penalty sensitivity, additional scenarios and latent probes (results in `results_deep/`; see `README_deep.txt`).
+- `rev_figures.py`: Figures 1-4 of the revised article (`python rev_figures.py results results_deep .`).
+- `rev_summary.py`: compact text summary of `results_deep/`.
+
+`pipeline.py` corrects the prior degrees of freedom of the moderated t-test used in the data-loading check (it now agrees with limma); `run_all.py` updates the reference values and checks that the input is on a log2 scale. No reported result of v1.1.0 is affected.

@@ -95,10 +95,12 @@ def step_repro(a):
     """Data-loading check: group sizes, share of differentially expressed genes (moderated t,
     BH FDR < 0.05) and DAV of the supervised panel must equal the stored reference values."""
     print("\n== Data-loading check (three cartilage cohorts) ==")
-    ref={"OA_cartilage_114007":(20,18,16.0,0.679),"OA_cartilage_117999":(10,10,6.3,0.738),
-         "OA_cartilage_57218":(33,40,1.9,0.282)}; out={}
+    ref={"OA_cartilage_114007":(20,18,15.9,0.679),"OA_cartilage_117999":(10,10,7.2,0.738),
+         "OA_cartilage_57218":(33,40,1.7,0.282)}; out={}   # DE percentages verified against limma 3.68.5 (eBayes, default settings)
     for k in CART:
         X,g,y=P.load_any(k); _,_,fdr=P.moderated_ttest(X,y)
+        if not (np.isfinite(X).all() and X.max()<30):      # log2-scale input is assumed throughout (fold-changes are added on this scale)
+            raise SystemExit(f"Data-loading check failed for {k}: expression values are not on a log2 scale (max {X.max():.1f})")
         de=P.sel_supervised_de(X,y); r2=P.point_biserial_r2(X,y)
         out[k]=dict(case=int((y==1).sum()),ctrl=int((y==0).sum()),
                     bgDE=round(100*(fdr<0.05).mean(),1),SupDE_R2dis=round(float(np.median(r2[de])),3))

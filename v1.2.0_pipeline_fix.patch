@@ -1,0 +1,41 @@
+diff --git a/pipeline.py b/pipeline.py
+index 2c1221d..f61da2e 100644
+--- a/pipeline.py
++++ b/pipeline.py
+@@ -49,7 +49,7 @@ def moderated_ttest(X, y):
+     s2 = ((n1-1)*v1 + (n0-1)*v0) / df_res        # pooled residual variance
+     s2 = np.clip(s2, 1e-12, None)
+     # eBayes: estimate prior d0, s0^2 from distribution of s2 (Smyth 2004, method of moments)
+-    z = np.log(s2)
++    z = np.log(np.maximum(s2, 1e-5*np.median(s2)))   # limma (fitFDist) floors very small variances when estimating the prior
+     e = z - sp.digamma(df_res/2) + np.log(df_res/2)
+     emean = e.mean()
+     evar = e.var(ddof=1) - sp.polygamma(1, df_res/2)   # df_res scalar -> scalar
+@@ -58,7 +58,7 @@ def moderated_ttest(X, y):
+     else:
+         from scipy.optimize import brentq
+         try:
+-            d0 = 2*brentq(lambda d: sp.polygamma(1, d/2) - evar, 1e-3, 1e6)
++            d0 = brentq(lambda d: sp.polygamma(1, d/2) - evar, 1e-3, 1e6)   # solves trigamma(d0/2) = evar for d0 (v1.1.0 doubled this value)
+         except Exception:
+             d0 = 1e6
+         s0_2 = np.exp(emean + sp.digamma(d0/2) - np.log(d0/2))
+diff --git a/run_all.py b/run_all.py
+index 9660361..fb26c34 100644
+--- a/run_all.py
++++ b/run_all.py
+@@ -95,10 +95,12 @@ def step_repro(a):
+     """Data-loading check: group sizes, share of differentially expressed genes (moderated t,
+     BH FDR < 0.05) and DAV of the supervised panel must equal the stored reference values."""
+     print("\n== Data-loading check (three cartilage cohorts) ==")
+-    ref={"OA_cartilage_114007":(20,18,16.0,0.679),"OA_cartilage_117999":(10,10,6.3,0.738),
+-         "OA_cartilage_57218":(33,40,1.9,0.282)}; out={}
++    ref={"OA_cartilage_114007":(20,18,15.9,0.679),"OA_cartilage_117999":(10,10,7.2,0.738),
++         "OA_cartilage_57218":(33,40,1.7,0.282)}; out={}   # DE percentages verified against limma 3.68.5 (eBayes, default settings)
+     for k in CART:
+         X,g,y=P.load_any(k); _,_,fdr=P.moderated_ttest(X,y)
++        if not (np.isfinite(X).all() and X.max()<30):      # log2-scale input is assumed throughout (fold-changes are added on this scale)
++            raise SystemExit(f"Data-loading check failed for {k}: expression values are not on a log2 scale (max {X.max():.1f})")
+         de=P.sel_supervised_de(X,y); r2=P.point_biserial_r2(X,y)
+         out[k]=dict(case=int((y==1).sum()),ctrl=int((y==0).sum()),
+                     bgDE=round(100*(fdr<0.05).mean(),1),SupDE_R2dis=round(float(np.median(r2[de])),3))
